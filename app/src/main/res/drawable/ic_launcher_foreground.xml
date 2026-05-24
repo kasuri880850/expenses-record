@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sophisticated Credit Card / Ledger Outline Card in Teal Accent -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M26,34 h56 c2.7,0 5,2.3 5,5 v30 c0,2.7 -2.3,5 -5,5 H26 c-2.7,0 -5,-2.3 -5,-5 V39 c0,-2.7 2.3,-5 5,-5 z" />
+    
+    <!-- Magnetic strip across card -->
+    <path
+        android:fillColor="#0C2340"
+        android:pathData="M21,43 h66 v7 H21 z" />
+    
+    <!-- Gold Microchip design in card corner -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M27,56 h8 v8 H27 z" />
+
+    <!-- Finance Growth Trend Line overlaying on card -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M43,67 L53,55 L63,61 L74,45 c0.5,-0.7 1.5,-0.7 2,0 l2.5,3.3 L74,45 H81 v7 H79 z" />
+</vector>
